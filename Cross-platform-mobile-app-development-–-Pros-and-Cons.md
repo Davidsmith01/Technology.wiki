@@ -1,4 +1,4 @@
-Are you planning to develop a mobile app for your business? You might have heard of a cross-platform app and before you hire a [mobile app development company](origamistudios.us) to develop one for you, you have to be sure if this is the right type of mobile app for your business.
+Are you planning to develop a mobile app for your business? You might have heard of a cross-platform app and before you hire a [mobile app development company](http://origamistudios.us) to develop one for you, you have to be sure if this is the right type of mobile app for your business.
 
 The truth is, it can get channeling to decide between a cross-platform app or a native mobile app. But if your requirements are pretty clear i.e. you need an app that works seamlessly on all platforms whether it is Android, iOS or Windows, then cross-platform is the right choice.
 
