@@ -30,7 +30,7 @@ Before signing a contract with your company regarding **mobile app development s
 
 **Cons**
 
-•	**Problems with UX:** It can be challenging to develop an app for a different operating system and screen layout but this problem can be in control if you have hired reliable [Android app development services](http://origamistudios.us).
+•	**Problems with UX:** It can be challenging to develop an app for a different operating system and screen layout but this problem can be in control if you have hired reliable [Android app development services](http://origamistudios.us/services/).
 
 •	**Integration problems:** It is difficult to integrate a cross-platform app to the local settings and third-party cloud services. For HTML5 Hybrid, callback programming is required for communicating with the native plugins and this makes the code a bit complicated. 
 
